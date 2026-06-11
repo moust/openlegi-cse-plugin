@@ -1,0 +1,20 @@
+{
+  "name": "openlegi-cse",
+  "version": "0.1.0",
+  "description": "Conseil juridique sourcé pour les élus CSE : Code du travail, conventions collectives et jurisprudence sociale via les outils MCP openlegi (Legifrance officiel), avec garde-fous anti-hallucination.",
+  "author": {
+    "name": "Quentin Aupetit",
+    "url": "https://github.com/moust"
+  },
+  "homepage": "https://github.com/moust/openlegi-cse",
+  "repository": "https://github.com/moust/openlegi-cse",
+  "license": "MIT",
+  "keywords": [
+    "cse",
+    "droit-du-travail",
+    "droit-social",
+    "openlegi",
+    "legifrance",
+    "convention-collective"
+  ]
+}

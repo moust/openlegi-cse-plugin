@@ -1,0 +1,13 @@
+{
+  "name": "openlegi-cse",
+  "owner": {
+    "name": "Quentin Aupetit"
+  },
+  "plugins": [
+    {
+      "name": "openlegi-cse",
+      "source": "./",
+      "description": "Conseil juridique sourcé pour les élus CSE via openlegi/Legifrance : Code du travail, conventions collectives, jurisprudence sociale."
+    }
+  ]
+}

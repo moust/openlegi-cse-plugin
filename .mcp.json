@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "openlegi-legifrance": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote@latest",
+        "https://mcp.openlegi.fr/legifrance/mcp?token=${OPENLEGI_TOKEN}"
+      ]
+    }
+  }
+}

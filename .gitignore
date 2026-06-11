@@ -1,0 +1,4 @@
+.DS_Store
+*.plugin
+*.skill
+node_modules/
